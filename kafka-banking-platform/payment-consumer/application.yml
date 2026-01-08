@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: payment-consumer
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: payment-consumer-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+confluent:
+  schema-registry:
+    url: http://localhost:8081

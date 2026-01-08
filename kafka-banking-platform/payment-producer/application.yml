@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: payment-producer
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: io.confluent.kafka.serializers.KafkaAvroSerializer
+confluent:
+  schema-registry:
+    url: http://localhost:8081
